@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 255 255 255;
+  --foreground: 17 24 39;
+}
+
+.dark {
+  --background: 3 7 18;
+  --foreground: 229 231 235;
+}
+
+html, body, :root {
+  height: 100%;
+}
+
+body {
+  background-color: rgb(var(--background));
+  color: rgb(var(--foreground));
+}
+
+.container {
+  @apply mx-auto px-4 sm:px-6 lg:px-8;
+}
